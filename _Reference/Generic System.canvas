@@ -1,0 +1,36 @@
+{
+	"nodes":[
+		{"id":"483557c22b50187f","type":"group","x":-1840,"y":-1360,"width":1360,"height":880,"label":"Problem Frame"},
+		{"id":"d05cb78ae7de8933","type":"group","x":-320,"y":-1360,"width":1360,"height":880,"label":"System Boundaries"},
+		{"id":"62dedec8d422432c","type":"group","x":1200,"y":-1360,"width":1360,"height":880,"label":"Core Capability Layers"},
+		{"id":"5ebcae8e6d55b46a","type":"group","x":1200,"y":-320,"width":1360,"height":880,"label":"State & Modeling"},
+		{"id":"56fb57f40d01b430","type":"group","x":1200,"y":760,"width":1360,"height":880,"label":"Operational Model"},
+		{"id":"a6304d2b7e345fef","type":"group","x":-320,"y":760,"width":1360,"height":880,"label":"Non-Functional Tradeoffs"},
+		{"id":"c3cfb7671663e910","type":"group","x":-1840,"y":760,"width":1360,"height":880,"label":"Non-Functional Tradeoffs"},
+		{"id":"7a6206fc86567383","type":"file","file":"__Projects/Systems Thinking/RAG Process Smells.md","x":-4840,"y":-560,"width":640,"height":640},
+		{"id":"6bf230125bd8dfb2","type":"text","text":"![[Architecture#2️⃣ System Boundaries]]","x":-280,"y":-1320,"width":580,"height":520},
+		{"id":"8be6e1cfcdb09025","type":"text","text":"![[Architecture#6️⃣ Non-Functional Tradeoffs]]","x":-280,"y":800,"width":560,"height":480},
+		{"id":"e1fd723b524f7e77","type":"file","file":"__Projects/Systems Thinking/Business Drivers.md","x":-1080,"y":-1320,"width":540,"height":400},
+		{"id":"c49bcd0247ef5c4c","type":"file","file":"__Projects/Systems_Thinking/Example Workflow.md","x":-830,"y":-330,"width":800,"height":930},
+		{"id":"e95779022dcbdde8","type":"text","text":"Generic System\n\n\nUse this template as a step by step of describing a system. \n\nCreate intermediate packets to briefly describe decision spaces. \n\nUtilize [[Decision Lenses]] to identify patterns that can be used to simplify and perform cognitive offloading. \n\nUtilize [[Cross-cutting Considerations]] to satisfy pillars that must be present for a good system ","x":280,"y":-30,"width":640,"height":330,"color":"4"},
+		{"id":"b388a5a845df6816","type":"text","text":"![[Architecture#1️⃣ Problem Frame]]","x":-1800,"y":-1320,"width":660,"height":580},
+		{"id":"bf7a2cc94c56800a","type":"file","file":"__Projects/Systems Thinking/Strategy for RAG.md","x":-4040,"y":-1440,"width":1040,"height":1210},
+		{"id":"f9116770100421fd","type":"text","text":"![[Architecture#3️⃣ Core Capability Layers (Vendor Neutral)]]","x":1240,"y":-1320,"width":560,"height":800},
+		{"id":"579aeb8d6e33330b","type":"text","text":"![[Architecture#4️⃣ State & Modeling]]","x":1240,"y":-280,"width":560,"height":640},
+		{"id":"a23be0db44aae38b","type":"text","text":"![[Architecture#5️⃣ Operational Model (Control Plane)]]","x":1240,"y":800,"width":560,"height":600},
+		{"id":"964291ffede1bd2a","type":"text","text":"![[Architecture#7️⃣ AI & Automation Strategy]]","x":-1800,"y":800,"width":560,"height":520},
+		{"id":"313537267d0e1a1c","type":"file","file":"__Projects/Systems_Thinking/Intermediate Packet Example.md","x":-1840,"y":-330,"width":800,"height":930},
+		{"id":"83b7b72f02e7c962","type":"file","file":"__Projects/Systems Thinking/Starter RAG Folder Structure.md","x":-4040,"y":-120,"width":1040,"height":800}
+	],
+	"edges":[
+		{"id":"a50185e589ae1f28","fromNode":"e95779022dcbdde8","fromSide":"left","toNode":"c49bcd0247ef5c4c","toSide":"right"},
+		{"id":"11ce96f6ed7c94cc","fromNode":"c49bcd0247ef5c4c","fromSide":"left","toNode":"313537267d0e1a1c","toSide":"right"},
+		{"id":"9ebbcc8625a216da","fromNode":"313537267d0e1a1c","fromSide":"top","toNode":"483557c22b50187f","toSide":"bottom"},
+		{"id":"d294b549b23fefa3","fromNode":"483557c22b50187f","fromSide":"right","toNode":"d05cb78ae7de8933","toSide":"left"},
+		{"id":"bc7c80550fb4bd42","fromNode":"d05cb78ae7de8933","fromSide":"right","toNode":"62dedec8d422432c","toSide":"left"},
+		{"id":"2183daa27176524e","fromNode":"62dedec8d422432c","fromSide":"bottom","toNode":"5ebcae8e6d55b46a","toSide":"top"},
+		{"id":"273c9f96b81ce541","fromNode":"5ebcae8e6d55b46a","fromSide":"bottom","toNode":"56fb57f40d01b430","toSide":"top"},
+		{"id":"25c6c70ccbd28a7c","fromNode":"56fb57f40d01b430","fromSide":"left","toNode":"a6304d2b7e345fef","toSide":"right"},
+		{"id":"92f965c3ea8181fc","fromNode":"a6304d2b7e345fef","fromSide":"left","toNode":"c3cfb7671663e910","toSide":"right"}
+	]
+}
