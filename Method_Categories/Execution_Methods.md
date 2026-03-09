@@ -433,8 +433,8 @@ Execution methods apply to all templates:
 - [07_Code_Review_Layered.md](../Templates/07_Code_Review_Layered.md) - Manual or Hybrid
 - [09_Exploratory_Data_Analysis.md](../Templates/09_Exploratory_Data_Analysis.md) - ReAct or Long Context
 
-### Domains That Use Execution
-- **[Work](../Domains/03_Work.md)** - Primary domain for execution methods
+### Contexts That Use Execution
+- **[Building](../Contexts/Building.md)** - Primary context for execution methods
 
 ---
 
@@ -534,4 +534,4 @@ Execution methods apply to all templates:
 
 ---
 
-**Next:** After execution, move to [Documentation](../Domains/04_Documentation.md) to capture results, or loop back to [Planning](../Domains/02_Planning.md) if you need to adjust approach.
+**Next:** After execution, move to [Capturing](../Contexts/Capturing.md) to capture results, or loop back to [Designing](../Contexts/Designing.md) if you need to adjust approach.

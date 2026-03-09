@@ -105,10 +105,19 @@ links: [[Related_IM]], [[Theory_Doc]]
 ---
 ```
 
-### Knowledge Layers (Three-Tier Structure)
-1. **Generic Theory** (`_Generic_Theory/`): Domain-level reusable knowledge organized by the 7-step architecture canvas
-2. **Systems** (`_Systems/`): System-specific IMs that reference generic theory
-3. **Work** (`_Work/`): Active project execution, ephemeral notes, tasks, and ad-hoc work
+### Knowledge Layers
+
+1. **Theory** (`_Theory/`): Fundamental knowledge integral to the system (9 core files)
+   - Core 10 Frameworks, Domain Theories, Problem Patterns, Decision Lenses, etc.
+   - If removed, the cognitive operating system doesn't work
+
+2. **Reference** (`_Reference/`): Supporting material, alternatives, cheat sheets
+   - Useful but not required for system to function
+   - Documentation frameworks, method alternatives, etc.
+
+3. **Work** (`_Work/`): Active project execution, ephemeral notes, generated prompts
+   - `_Work/prompts/` contains generated prompts from `/start-problem`
+   - Temporary work that may be promoted to permanent knowledge
 
 ### 7-Step Architecture Canvas
 The framework for structuring system architecture (vendor-neutral):
@@ -127,14 +136,14 @@ The framework for structuring system architecture (vendor-neutral):
 When the user presents a problem without specifying a method, apply this protocol to systematically route to the appropriate framework:
 
 ### 1. Pattern Recognition
-- Read `_Reference/Problem Pattern Taxonomy.md` to identify problem type
+- Read `_Theory/Problem_Pattern_Taxonomy.md` to identify problem type
 - Classify based on:
   - **Problem characteristics**: Unclear problem, uncertain solution, multiple options, need to communicate, investigating data, debugging, learning, innovating, etc.
   - **Domain**: Architecture, Decision Making, Debugging, Communication, Data Analysis, etc.
 - Identify 1-3 most likely problem patterns
 
 ### 2. Framework Selection
-- Read relevant section of `_Reference/Domain Theories and Frameworks.md`
+- Read relevant section of `_Theory/Domain_Theories_and_Frameworks.md`
 - Consult the Framework Selection Map in that document
 - Suggest 1-2 most appropriate frameworks with brief rationale
 - Ask user to confirm or choose alternative
@@ -203,7 +212,7 @@ Pick tools based on what you need right now, regardless of context:
 | **[Format Methods](Method_Categories/Format_Methods.md)** | Synthetic | Templates for plans/docs |
 | **[Execution Methods](Method_Categories/Execution_Methods.md)** | Deductive | How to do work (Ralph, agents, etc.) |
 
-**See [Thinking Modes](_Reference/Thinking_Modes.md) for details on thinking types.**
+**See [Thinking Modes](_Theory/Thinking_Modes.md) for details on thinking types.**
 
 **Key:** Any tool can be used in any context. Thinking types help you choose what fits your current need.
 
@@ -290,7 +299,7 @@ This repository is designed for RAG ingestion:
 
 ## Terminology Reference
 
-For consistent language across the system, refer to `_Reference/Lexicon - Terminology Guide.md`:
+For consistent language across the system, refer to `_Theory/Lexicon.md`:
 
 - **Domain**: General area of work (e.g., Architecture, Debugging, Communication)
 - **Problem Pattern**: Recognizable, recurring problem type
@@ -302,16 +311,47 @@ For consistent language across the system, refer to `_Reference/Lexicon - Termin
 
 ## Available Skills
 
-Skills available through Claude Code:
-- `/start-problem` - Framework-guided problem solving
+### Primary Workflow: Interview-to-Prompt System
+
+**`/start-problem`** - Systematic problem scoping and prompt generation
+
+**When to use:** Any time you're starting work on a problem or task
+
+**What it does:**
+1. **Interviews you** about the problem (free-form description)
+2. **Routes to framework** using Problem Pattern Taxonomy
+3. **Reads existing docs** and synthesizes context
+4. **Generates complete prompt** in standard format (YAML + Markdown)
+5. **Saves to** `_Work/prompts/YYYY-MM-DD_framework_topic.md`
+6. **Offers choices:** Execute now, review first, or save for later
+
+**Output:** Complete, autonomous prompt that includes:
+- What We're Doing (objective)
+- Why It Matters (context, stakeholders, timeline)
+- What We Have (synthesized from docs + interview)
+- How We'll Do It (framework approach)
+- Rules of Engagement (standards, methods)
+- Out of Scope (explicit non-goals)
+- Done Looks Like (success criteria)
+- Template Reference (for execution)
+
+**Benefits:**
+- Prompts work in any AI (delegatable)
+- Prompts are reusable (save and iterate)
+- Documentation synthesized (self-contained)
+- Single source of truth (templates remain authoritative)
+
+### Supporting Skills
+
 - `/consolidate-work` - Extract knowledge from scattered notes
 - `/decision-matrix` - Multi-method decision analysis
-- `/evaluate-planning-options` - Analyze and recommend planning formats
+- `/evaluate-planning-options` - Analyze planning formats
 - `/map-system` - Understand system architecture
+- `/review-unfamiliar-pr` - Review unfamiliar pull requests
 - `/build-skill` - Create new skills
 - `/validate-skill` - Quality assurance for skills
 
-See `.claude/commands/` for all available skills.
+See `.claude/commands/` for all local skills.
 
 ---
 

@@ -1,7 +1,9 @@
 ---
-type: Reference
-tags: #lexicon #terminology #definitions
+type: Theory
+tags: lexicon, terminology, definitions
+related: Problem_Pattern_Taxonomy, Domain_Theories_and_Frameworks
 created: 2026-02-27
+updated: 2026-03-09
 ---
 
 # Lexicon - Terminology Guide

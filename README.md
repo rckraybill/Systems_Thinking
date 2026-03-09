@@ -63,14 +63,15 @@ Pick tools based on what you need right now, regardless of context:
 3. Browse **[Method Categories](Method_Categories/)** to find tools
 
 ### Have a specific problem?
-1. Identify your **Domain** (which phase are you in?)
+1. Identify your **Context** (which phase are you in?)
 2. Pick a **Method Category** (what do you need to do?)
 3. Check **[Templates/](Templates/)** for ready-to-use formats
-4. Dive into **[_Reference/](_Reference/)** for deep theory
+4. Dive into **[_Theory/](_Theory/)** for fundamental knowledge
 
-### Want to build something?
-- See **[BUILD_PLAN.md](BUILD_PLAN.md)** for the layered roadmap
-- See **[REORGANIZATION_PLAN.md](REORGANIZATION_PLAN.md)** for structure details
+### Want to understand the system?
+- Browse **[_Theory/](_Theory/)** for fundamental knowledge
+- Check **[Templates/](Templates/)** to see all available frameworks
+- Read **[CLAUDE.md](CLAUDE.md)** for AI usage guidance
 
 ---
 
@@ -79,8 +80,29 @@ Pick tools based on what you need right now, regardless of context:
 ```
 Systems_Thinking/
 ├── README.md                    ← You are here
-├── CLAUDE.md                    ← Core concepts and guidance
-├── BUILD_PLAN.md                ← What to build when
+├── CLAUDE.md                    ← AI instructions and core concepts
+│
+├── _Theory/                     ← 🆕 Fundamental knowledge (9 files)
+│   ├── Core_10_Frameworks.md
+│   ├── Domain_Theories_and_Frameworks.md
+│   ├── Problem_Pattern_Taxonomy.md
+│   ├── Decision_Lenses.md
+│   ├── Cross_Cutting_Considerations.md
+│   ├── Atomic_Task_Theory.md
+│   ├── Thinking_Modes.md
+│   ├── Lexicon.md
+│   └── Starting_Workflow.md
+│
+├── Templates/                   ← Ready-to-use templates (17 total)
+│   ├── 00_Standard_Prompt_Format.md
+│   ├── 01_Hypothesis_Driven_Debugging.md
+│   ├── 02_Multi_Criteria_Decision_Analysis.md
+│   ├── 12_Atomic_Task_Decomposition.md
+│   ├── 13_MECE_Analysis.md
+│   ├── 14_Jobs_to_Be_Done.md
+│   ├── 15_First_Principles_Thinking.md
+│   ├── 16_Reversibility_Assessment.md
+│   └── ... (see Templates/README.md)
 │
 ├── Contexts/                    ← Where you are (4 docs, non-sequential)
 │   ├── Exploring.md
@@ -98,23 +120,17 @@ Systems_Thinking/
 │   ├── Format_Methods.md
 │   └── Execution_Methods.md
 │
-├── Templates/                   ← Ready-to-use templates (10+)
-│   ├── 01_Hypothesis_Driven_Debugging.md
-│   ├── 02_Multi_Criteria_Decision_Analysis.md
-│   └── ... (see Templates/README.md)
+├── _Reference/                  ← Supporting reference material (8 files)
+│   ├── Documentation_Frameworks.md
+│   ├── Empirical_vs_Heuristic.md
+│   ├── Method_Alternatives.md
+│   └── ... (alternatives and cheat sheets)
 │
-├── _Reference/                  ← Deep theory and frameworks
-│   ├── Thinking_Modes.md
-│   ├── Problem_Pattern_Taxonomy.md
-│   ├── Domain_Theories_and_Frameworks.md
-│   ├── Core_10_Frameworks.md
-│   ├── Atomic_Task_Theory.md
-│   └── ... (15+ reference docs)
+├── _Work/                       ← Active work, ephemeral notes
+│   └── prompts/                 ← 🆕 Generated prompts (reusable)
 │
-├── _Work/                       ← Active project work (ephemeral)
-├── _Archive/                    ← Old content (historical reference)
-├── Documentation_Guidelines/    ← Execution standards for documentation
-└── .claude/                     ← Skills and commands
+├── Documentation_Guidelines/    ← Documentation standards
+└── .claude/commands/            ← Skills (start-problem, etc.)
 ```
 
 ---
@@ -156,23 +172,50 @@ Atomic, reusable units of knowledge with YAML frontmatter, optimized for RAG ret
 
 ## 🔧 Available Skills
 
-Run these commands in Claude Code:
+### Interview-to-Prompt System 🆕
 
-- `/start-problem` - Framework-guided problem solving
+**`/start-problem`** - Guided problem scoping with AI
+- Interviews you about your problem
+- Routes to appropriate framework automatically
+- Reads existing documentation and synthesizes context
+- Generates complete, reusable prompt
+- Saves to `_Work/prompts/` for iteration/delegation
+- Optionally executes the framework for you
+
+**How it works:**
+1. You describe what you're working on
+2. AI routes to correct template (MCDA, Atomic Tasks, etc.)
+3. AI interviews you with template-specific questions
+4. AI reads and synthesizes existing documentation
+5. Complete prompt saved to `_Work/prompts/YYYY-MM-DD_framework_topic.md`
+6. You choose: Execute now, review first, or save for later
+
+**Benefits:**
+- ✅ Guided scoping (don't manually fill templates)
+- ✅ Complete prompts (all context for autonomous execution)
+- ✅ Reusable (save, iterate, run multiple times)
+- ✅ Delegatable (copy to any AI or team member)
+
+### Other Skills
+
 - `/consolidate-work` - Extract knowledge from scattered notes
 - `/decision-matrix` - Multi-method decision analysis
-- `/evaluate-planning-options` - Analyze and recommend planning formats
+- `/evaluate-planning-options` - Analyze planning formats
+- `/map-system` - Understand system architecture
+- `/review-unfamiliar-pr` - Review unfamiliar pull requests
+- `/build-skill` - Create new skills
+- `/validate-skill` - Quality assurance for skills
 
-See `.claude/commands/` for all available skills.
+See `.claude/commands/` for all local skills.
 
 ---
 
 ## 📚 Further Reading
 
 - **Core Concepts**: Read [CLAUDE.md](CLAUDE.md) for detailed guidance
-- **Problem Patterns**: See [_Reference/Problem_Pattern_Taxonomy.md](_Reference/Problem Pattern Taxonomy.md)
-- **Frameworks**: See [_Reference/Core_10_Frameworks.md](_Reference/Core 10 Frameworks.md)
-- **Build Roadmap**: See [BUILD_PLAN.md](BUILD_PLAN.md)
+- **Problem Patterns**: See [_Theory/Problem_Pattern_Taxonomy.md](_Theory/Problem_Pattern_Taxonomy.md)
+- **Frameworks**: See [_Theory/Core_10_Frameworks.md](_Theory/Core_10_Frameworks.md)
+- **All Theory**: Browse [_Theory/](_Theory/) for fundamental knowledge
 
 ---
 
@@ -195,4 +238,4 @@ See `.claude/commands/` for all available skills.
 
 ---
 
-*Start with the Domain that matches your current phase, then pick the Method Category that fits your need.*
+*Start with the Context that matches your current phase, then pick the Method Category that fits your need.*

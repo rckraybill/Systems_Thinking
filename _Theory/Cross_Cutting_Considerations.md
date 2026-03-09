@@ -1,5 +1,13 @@
+---
+type: Theory
+tags: ccc, cross_cutting, system_factors
+related: Decision_Lenses, Problem_Pattern_Taxonomy
+created: 2026-02-27
+updated: 2026-03-09
+---
 
-# Cross-Cutting Considerations
+# Cross-Cutting Considerations (CCCs)
+
 *High-level factors that influence multiple IMs or areas of the system. Use as a checklist or link targets from IMs.*
 
 - **Reliability / Fault Tolerance** – How will failures propagate? Are there backup, retry, or fallback mechanisms?  

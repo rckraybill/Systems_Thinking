@@ -1,0 +1,9 @@
+# This directory stores generated prompts from /start-problem skill
+
+Generated prompts are complete, standalone task descriptions that can be:
+- Saved for later execution
+- Iteratively refined
+- Delegated to any AI
+- Reused across projects
+
+Naming convention: YYYY-MM-DD_framework_topic.md

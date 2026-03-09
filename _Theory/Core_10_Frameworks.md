@@ -1,3 +1,11 @@
+---
+type: Theory
+tags: core_frameworks, essential, foundational
+related: Domain_Theories_and_Frameworks, Problem_Pattern_Taxonomy
+created: 2026-02-27
+updated: 2026-03-09
+---
+
 # Core 10 Frameworks - Essential Toolkit
 
 *The most versatile frameworks for daily work - master these first*

@@ -423,9 +423,9 @@ START: What kind of decision?
 - **`/decision-matrix`** - Multi-method decision analysis ⭐
 - `/start-problem` - Framework-guided decision-making
 
-### Domains That Use Decisions
-- [Ideation](../Domains/01_Ideation.md) - Choose approach
-- [Planning](../Domains/02_Planning.md) - Choose format, prioritize work
+### Contexts That Use Decisions
+- [Exploring](../Contexts/Exploring.md) - Choose approach
+- [Designing](../Contexts/Designing.md) - Choose format, prioritize work
 
 ---
 
@@ -472,4 +472,4 @@ Not all decisions need the same rigor:
 
 ---
 
-**Next:** After making a decision, typically move to [Planning](../Domains/02_Planning.md) to structure the chosen approach, or [Work](../Domains/03_Work.md) to execute.
+**Next:** After making a decision, typically move to [Designing](../Contexts/Designing.md) to structure the chosen approach, or [Building](../Contexts/Building.md) to execute.

@@ -388,10 +388,10 @@ Most templates use structuring implicitly:
 - `/consolidate-work` - Structure scattered notes
 - `/start-problem` - Framework-guided structuring
 
-### Domains That Use Structuring
-- [Ideation](../Domains/01_Ideation.md) - Structure exploration
-- [Planning](../Domains/02_Planning.md) - Structure work
-- [Documentation](../Domains/04_Documentation.md) - Structure knowledge
+### Contexts That Use Structuring
+- [Exploring](../Contexts/Exploring.md) - Structure exploration
+- [Designing](../Contexts/Designing.md) - Structure work
+- [Capturing](../Contexts/Capturing.md) - Structure knowledge
 
 ---
 

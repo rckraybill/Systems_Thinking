@@ -1,7 +1,9 @@
 ---
-type: Meta-Framework
-tags: #patterns #taxonomy #cognitive-offloading
-links: [[Atomic Task Theory]], [[Decision Lenses]], [[Documentation Frameworks]], [[Core 10 Frameworks]], [[Domain Theories and Frameworks]], [[Lexicon]]
+type: Theory
+tags: patterns, taxonomy, problem_recognition
+related: Atomic_Task_Theory, Decision_Lenses, Core_10_Frameworks, Domain_Theories_and_Frameworks, Lexicon
+created: 2026-02-27
+updated: 2026-03-09
 ---
 
 # Problem Pattern Taxonomy

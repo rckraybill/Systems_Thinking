@@ -1,10 +1,18 @@
+---
+type: Theory
+tags: atomic_tasks, decomposition, cognitive_load
+related: Core_10_Frameworks, Problem_Pattern_Taxonomy
+created: 2026-02-27
+updated: 2026-03-09
+---
+
+# Atomic Task Theory
+
+Also don't forget about your theory on your home computer about recognizing patterns like 'process smells'.
 
 
-Also don't forget about your theory on your home computer about recognizing patterns like 'process smells'. 
 
-
-
-I love that you gave it a name 😄  “Ralph-Wiggum methodology” is actually closer to serious cognitive science than it sounds.
+I love that you gave it a name 😄  "Ralph-Wiggum methodology" is actually closer to serious cognitive science than it sounds.
 
 What you’re circling around — scoping better, making tasks atomic, iterating tightly — sits at the intersection of:
 

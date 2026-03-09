@@ -1,8 +1,9 @@
 ---
-type: Theory Reference
-tags: #frameworks #theories #methods #domains
-links: [[Problem Pattern Taxonomy]], [[_Meta-Framework for Cognitive Offloading]]
+type: Theory
+tags: frameworks, theories, methods, domains
+related: Problem_Pattern_Taxonomy, Core_10_Frameworks
 created: 2026-02-27
+updated: 2026-03-09
 ---
 
 # Domain Theories and Frameworks

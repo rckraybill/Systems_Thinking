@@ -78,31 +78,88 @@ tags: #template #[domain]
 
 ---
 
-## Current Templates
+## Current Templates (16 Total)
 
-### Core Templates (Created)
+### ⭐ Core 10 Framework Templates (Complete)
 
-**11. System Documentation (6-File Format)** ⭐ - [11_System_Documentation.md](11_System_Documentation.md)
-- **Purpose**: Document complex systems with consistent structure
-- **Use for**: Microservices, data pipelines, subsystems, any complex system
-- **Output**: 6 numbered files (01_Overview through 06_Cross_Cutting) + Reference/ folder
-- **Pattern**: Combines systems engineering, decision lenses, and investigation tools
-- **Created**: 2026-03-06
+**Essential frameworks to master first:**
 
-### High Priority (To Be Created)
-1. **Hypothesis-Driven Debugging** - Production issues, system failures
-2. **Multi-Criteria Decision Analysis** - Vendor selection, architecture choices
-3. **Problem Statement Canvas** - Project kickoffs, unclear requirements
-4. **Research Investigation (Reduction of Unknowns)** - Technology evaluation
-5. **Technical Writing (Pyramid + SCQA)** - Proposals, documentation
-6. **5 Whys Root Cause Analysis** - Retrospectives, incident analysis
-7. **Code Review (Layered Review)** - PR reviews, quality assessment
-8. **Decision Pre-Mortem** - High-stakes decisions, risk identification
-9. **Exploratory Data Analysis** - New datasets, data quality assessment
-10. **A/B Test Design** - Feature validation, experiments
+1. **[01_Hypothesis_Driven_Debugging](01_Hypothesis_Driven_Debugging.md)** - Core 10 #5
+   - Production issues, mysterious bugs, system failures
+   - Systematic hypothesis testing approach
 
-### Future Templates
-(Add as patterns are validated through real usage)
+2. **[02_Multi_Criteria_Decision_Analysis](02_Multi_Criteria_Decision_Analysis.md)** - Core 10 #8
+   - Vendor selection, architecture decisions, multi-factor choices
+   - Weighted criteria evaluation
+
+4. **[04_Research_Investigation](04_Research_Investigation.md)** - Core 10 #7 (Reduction of Unknowns)
+   - Technology evaluation, unknown unknowns, research planning
+   - Classify knowledge state, apply appropriate investigation strategy
+
+5. **[05_Technical_Writing](05_Technical_Writing.md)** - Core 10 #6 (Pyramid Principle)
+   - Proposals, documentation, executive communication
+   - Conclusion-first structure with supporting arguments
+
+8. **[08_Decision_PreMortem](08_Decision_PreMortem.md)** - Core 10 #4
+   - High-stakes decisions, risk identification, planning
+   - Imagine failure, work backward to prevent it
+
+12. **[12_Atomic_Task_Decomposition](12_Atomic_Task_Decomposition.md)** ⭐ - Core 10 #1
+   - Breaking complex work into executable units
+   - Single verb rule, input→output→success format
+   - **NEW** 2026-03-09
+
+13. **[13_MECE_Analysis](13_MECE_Analysis.md)** ⭐ - Core 10 #2
+   - Organizing information with no overlap and no gaps
+   - Mutually Exclusive, Collectively Exhaustive validation
+   - **NEW** 2026-03-09
+
+14. **[14_Jobs_to_Be_Done](14_Jobs_to_Be_Done.md)** ⭐ - Core 10 #9
+   - Understanding user needs beyond feature requests
+   - Situation→Motivation→Outcome framework
+   - **NEW** 2026-03-09
+
+15. **[15_First_Principles_Thinking](15_First_Principles_Thinking.md)** ⭐ - Core 10 #3
+   - Challenging assumptions for breakthrough solutions
+   - Assumption challenge → Fundamentals → Rebuild
+   - **NEW** 2026-03-09
+
+16. **[16_Reversibility_Assessment](16_Reversibility_Assessment.md)** ⭐ - Core 10 #10
+   - Match decision process to risk/reversibility
+   - Two-way vs one-way door framework
+   - **NEW** 2026-03-09
+
+### Additional Templates
+
+3. **[03_Problem_Statement_Canvas](03_Problem_Statement_Canvas.md)**
+   - Project kickoffs, unclear requirements
+   - Who/What/When/Where/Why/How framework
+
+6. **[06_5_Whys_Root_Cause](06_5_Whys_Root_Cause.md)**
+   - Retrospectives, incident analysis
+   - Drill from symptom to root cause
+
+7. **[07_Code_Review_Layered](07_Code_Review_Layered.md)**
+   - PR reviews, quality assessment
+   - Correctness → Performance → Maintainability → Security
+
+9. **[09_Exploratory_Data_Analysis](09_Exploratory_Data_Analysis.md)**
+   - New datasets, data quality assessment
+   - Summary stats, distributions, relationships, missing data
+
+10. **[10_AB_Test_Design](10_AB_Test_Design.md)**
+   - Feature validation, experiments
+   - Hypothesis-driven experimentation
+
+11. **[11_System_Documentation](11_System_Documentation.md)**
+   - Complex system documentation
+   - 6-file format (Overview through Cross-Cutting Concerns)
+
+### Future Templates (Domain Gaps)
+- **Ideation**: SCAMPER, Brainstorming
+- **Learning**: Feynman Technique, Deliberate Practice
+- **Innovation**: Lean Startup, Prototyping Fidelity
+- **Problem-Solving Patterns**: 12 fundamental patterns guide
 
 ---
 

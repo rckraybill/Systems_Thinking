@@ -578,9 +578,9 @@ All files in [Templates/](../Templates/) are format examples:
 - `/evaluate-planning-options` - Analyze and recommend planning formats
 - `/consolidate-work` - Structure scattered notes into format
 
-### Domains That Use Formats
-- [Planning](../Domains/02_Planning.md) - Planning formats
-- [Documentation](../Domains/04_Documentation.md) - Documentation formats
+### Contexts That Use Formats
+- [Designing](../Contexts/Designing.md) - Planning formats
+- [Capturing](../Contexts/Capturing.md) - Documentation formats
 
 ---
 
@@ -632,4 +632,4 @@ All files in [Templates/](../Templates/) are format examples:
 
 ---
 
-**Next:** After choosing format, use [Structuring Methods](Structuring_Methods.md) to organize content, then [Documentation](../Domains/04_Documentation.md) phase to write and publish.
+**Next:** After choosing format, use [Structuring Methods](Structuring_Methods.md) to organize content, then [Capturing](../Contexts/Capturing.md) context to write and publish.
