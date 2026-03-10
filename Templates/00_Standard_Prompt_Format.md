@@ -34,7 +34,11 @@ Yes
 - [Constraint 3]
 
 ## How We'll Do It
-[Framework/methodology to use]
+
+**Framework:** [Framework name and template reference]
+
+**Execution Method:** [Ralph Loop | Long Context | Manual | Hybrid]
+- [Why this method fits the work]
 
 **Approach:**
 1. [Step 1]
