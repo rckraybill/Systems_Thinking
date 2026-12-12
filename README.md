@@ -1,18 +1,18 @@
 # Systems Thinking - Navigation Guide
 
-**A cognitive operating system for problem-solving and knowledge management**
+**Notes and templates for deciding how to approach a problem: which method fits, what evidence counts, and when to stop.**
 
 ---
 
 ## 🎯 What Is This?
 
-This repository provides a **reusable framework** for:
+It is a set of references and templates I use for:
 - Systematic problem-solving across domains
 - Architectural decision-making
 - Knowledge capture and retrieval (RAG-ready)
 - Choosing the right method for the job
 
-Think of it as a **meta-framework** — not prescribing one way to work, but helping you choose the right approach for your current phase and problem type.
+The point is choosing a method deliberately instead of defaulting to whichever one comes to mind first.
 
 ---
 
